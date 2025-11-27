@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Novo Andar Reformas Ltda</title>
+
+    <!-- Fonte futurista -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+
+    <style>
+        /* ================================
+           ESTILO GLOBAL FUTURISTA
+        =================================*/
+        body {
+            margin: 0;
+            background: #0a0f1f;
+            font-family: "Montserrat", sans-serif;
+            color: #e6e6e6;
+            overflow-x: hidden;
+        }
+
+        h1, h2, h3 {
+            color: #00d9ff;
+            text-transform: uppercase;
+            text-shadow: 0 0 5px #00d9ff, 0 0 10px #00d9ff;
+        }
+
+        p {
+            line-height: 1.6;
+        }
+
+        nav {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background: rgba(10,15,31,0.9);
+            border-bottom: 1px solid #00d9ff;
+            padding: 15px 0;
+            backdrop-filter: blur(8px);
+            z-index: 1000;
+        }
+
+        nav ul {
+            display: flex;
+            justify-content: center;
+            gap: 35px;
+            list-style: none;
+            margin: 0;
+            padding: 0;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #00d9ff;
+            letter-spacing: 2px;
+            font-weight: 600;
+            transition: .3s;
+        }
+
+        nav a:hover {
+            color: #000;
+            background: #00d9ff;
+            padding: 6px 18px;
+            border-radius: 6px;
+            box-shadow: 0 0 10px #00d9ff;
+        }
+
+        section {
+            padding: 120px 10%;
+            position: relative;
+        }
+
+        .btn {
+            background: #00d9ff;
+            color: #000;
+            padding: 14px 30px;
+            display: inline-block;
+            margin-top: 20px;
+            border-radius: 8px;
+            font-weight: bold;
+            transition: 0.3s;
+            text-decoration: none;
+        }
+
+        .btn:hover { 
+            transform: scale(1.05); 
+            background: #00a2c2; 
+            box-shadow: 0 0 15px #00d9ff;
+        }
+
+        /* =========================
+           CARDS FUTURISTAS
+        ==========================*/
+        .card {
+            background: #11172b;
+            padding: 25px;
+            border-radius: 12px;
+            border: 1px solid #00d9ff4f;
+            transition: .3s;
+            margin-bottom: 20px;
+            box-shadow: 0 0 10px rgba(0,217,255,0.3);
+        }
+
+        .card:hover {
+            transform: scale(1.02);
+            border-color: #00d9ff;
+            box-shadow: 0 0 20px #00d9ff;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px,1fr));
+            gap: 25px;
+        }
+
+        /* =========================
+           IMAGENS FUTURISTAS
+        ==========================*/
+        .image-section {
+            width: 100%;
+            border-radius: 12px;
+            overflow: hidden;
+            margin-bottom: 30px;
+            box-shadow: 0 0 15px rgba(0,217,255,0.5);
+        }
+
+        .image-section img {
+            width: 100%;
+            display: block;
+            transition: transform 0.5s;
+        }
+
+        .image-section img:hover {
+            transform: scale(1.05);
+        }
+
+        footer {
+            padding: 40px;
+            text-align: center;
+            border-top: 1px solid #00d9ff;
+            color: #00d9ff;
+            text-shadow: 0 0 5px #00d9ff;
+        }
+
+        /* =========================
+           SECTIONS DIFERENCIADAS
+        ==========================*/
+        #inicio {
+            text-align: center;
+        }
+
+        #sobre {
+            background: linear-gradient(135deg, #0a0f1f, #11172b);
+        }
+
+        #servicos {
+            background: linear-gradient(135deg, #11172b, #0a0f1f);
+        }
+
+        #garantia {
+            background: linear-gradient(135deg, #0a0f1f, #11172b);
+        }
+
+        #referencias {
+            background: linear-gradient(135deg, #11172b, #0a0f1f);
+        }
+
+        #depoimentos {
+            background: linear-gradient(135deg, #0a0f1f, #11172b);
+        }
+
+        #contato {
+            background: linear-gradient(135deg, #11172b, #0a0f1f);
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- ======================
+         MENU PRINCIPAL
+    =======================-->
+    <nav>
+        <ul>
+            <li><a href="#inicio">Início</a></li>
+            <li><a href="#sobre">Sobre Nós</a></li>
+            <li><a href="#servicos">Serviços</a></li>
+            <li><a href="#garantia">Garantia</a></li>
+            <li><a href="#referencias">Referências</a></li>
+            <li><a href="#depoimentos">Depoimentos</a></li>
+            <li><a href="#contato">Contato</a></li>
+        </ul>
+    </nav>
+
+    <!-- ======================
+         SEÇÃO INICIAL
+    =======================-->
+    <section id="inicio">
+        <h1>Novo Andar Reformas Ltda</h1>
+        <p>Excelência em reformas prediais, impermeabilizações, revitalizações e soluções técnicas com garantia registrada em cartório.</p>
+        <a class="btn" href="#contato">Solicitar Orçamento</a>
+        <div class="image-section">
+            <img src="https://images.unsplash.com/photo-1591012911204-9d155b2f3a36?auto=format&fit=crop&w=1350&q=80" alt="Prédio em reforma">
+        </div>
+    </section>
+
+    <!-- ======================
+         SOBRE NÓS
+    =======================-->
+    <section id="sobre">
+        <h2>Sobre Nós</h2>
+        <p>A Novo Andar Reformas Ltda é especialista em reformas e impermeabilizações prediais com tecnologia avançada, execução limpa e garantia real de 10 anos registrada em cartório.</p>
+        <div class="image-section">
+            <img src="https://images.unsplash.com/photo-1570129477492-45c003edd2be?auto=format&fit=crop&w=1350&q=80" alt="Equipe técnica">
+        </div>
+    </section>
+
+    <!-- ======================
+         SERVIÇOS
+    =======================-->
+    <section id="servicos">
+        <h2>Nossos Serviços</h2>
+        <div class="grid">
+            <div class="card"><h3>Reformas Prediais</h3><p>Fachadas, revitalização, pastilhas, estrutura e pintura completa.</p></div>
+            <div class="card"><h3>Impermeabilização</h3><p>Lajes, piscinas, garagens, reservatórios, poço de elevador.</p></div>
+            <div class="card"><h3>Recuperação Estrutural</h3><p>Reparo de infiltrações, corrosão, trincas e concreto.</p></div>
+            <div class="card"><h3>Consultoria Técnica</h3><p>Laudos, ART/CREA e inspeções prediais.</p></div>
+        </div>
+    </section>
+
+    <!-- ======================
+         GARANTIA
+    =======================-->
+    <section id="garantia">
+        <h2>Garantia</h2>
+        <p>Nossa impermeabilização possui 10 anos de garantia registrada em cartório para total segurança do cliente.</p>
+        <div class="image-section">
+            <img src="https://images.unsplash.com/photo-1560185127-6aa7039b1a20?auto=format&fit=crop&w=1350&q=80" alt="Garantia">
+        </div>
+    </section>
+
+    <!-- ======================
+         REFERÊNCIAS
+    =======================-->
+    <section id="referencias">
+        <h2>Prédios de Referência</h2>
+        <div class="grid">
+            <div class="image-section">
+                <img src="https://images.unsplash.com/photo-1528909514045-2fa4ac7a08ba?auto=format&fit=crop&w=1350&q=80" alt="Prédio 1">
+            </div>
+            <div class="image-section">
+                <img src="https://images.unsplash.com/photo-1568605114967-8130f3a36994?auto=format&fit=crop&w=1350&q=80" alt="Prédio 2">
+            </div>
+            <div class="image-section">
+                <img src="https://images.unsplash.com/photo-1591012911204-9d155b2f3a36?auto=format&fit=crop&w=1350&q=80" alt="Prédio 3">
+            </div>
+        </div>
+    </section>
+
+    <!-- ======================
+         DEPOIMENTOS
+    =======================-->
+    <section id="depoimentos">
+        <h2>Depoimentos</h2>
+        <div class="grid">
+            <div class="card"><p>“Serviço impecável, garantiu segurança total ao condomínio.” — Síndica Cláudia</p></div>
+            <div class="card"><p>“Resolveram infiltrações que ninguém conseguia.” — Condomínio Monte Azul</p></div>
+            <div class="card"><p>“A melhor empresa que já contratamos.” — Gestão Predial RP</p></div>
+        </div>
+    </section>
+
+    <!-- ======================
+         CONTATO
+    =======================-->
+    <section id="contato">
+        <h2>Contato</h2>
+        <p>📞 WhatsApp: (XX) XXXX-XXXX</p>
+        <p>📧 Email: contato@novoandar.com</p>
+        <p>📍 Endereço: Rua ___, Cidade – Estado</p>
+        <div class="image-section">
+            <img src="https://images.unsplash.com/photo-1521790797524-b2497295b8a2?auto=format&fit=crop&w=1350&q=80" alt="Contato">
+        </div>
+    </section>
+
+    <footer>
+        © 2025 — Novo Andar Reformas Ltda
+    </footer>
+
+</body>
+</html>
